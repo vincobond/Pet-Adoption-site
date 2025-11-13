@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6366F1" />
+    <meta name="description" content="AI-powered pet adoption platform connecting loving families with their perfect companions" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>PawfectMatch - AI Pet Adoption Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Force light mode by default - remove dark class
+      (function() {
+        const root = document.documentElement;
+        root.classList.remove('dark');
+        // Only apply dark if explicitly saved
+        const saved = localStorage.getItem('pawfectmatch_theme');
+        if (saved === 'dark') {
+          root.classList.add('dark');
+        } else {
+          // Ensure light mode
+          localStorage.setItem('pawfectmatch_theme', 'light');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-DnxcqX86.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DLiYhQmU.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+

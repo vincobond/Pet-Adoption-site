@@ -1,0 +1,11 @@
+{
+  "name": "PawfectMatch - AI Pet Adoption Platform",
+  "short_name": "PawfectMatch",
+  "description": "AI-powered pet adoption platform connecting loving families with their perfect companions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#6366F1",
+  "icons": []
+}
+
